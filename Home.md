@@ -54,11 +54,11 @@ To install the yt-dlp Firefox Helper, follow these steps:
 
 ## Troubleshooting
 
-If you encounter issues during installation or operation, consult the [Troubleshooting section](#troubleshooting) in the README file.
+If you encounter issues during installation or operation, consult the [Troubleshooting section](https://github.com/iron4umx/yt_dlp_firefox/blob/master/windows_helper_installer/README.md) in the README file.
 
 ## Additional Resources
 
-For more information and support, refer to the project's [GitHub repository](https://github.com/your-repository-link).
+For more information and support, refer to the project's [GitHub repository](https://github.com/iron4umx/yt_dlp_firefox).
 
 Feel free to contribute to the project and help improve the extension and the setup utility for a seamless experience across different platforms.
 
